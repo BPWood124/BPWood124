@@ -1,16 +1,28 @@
-## Hi there 👋
+# Yo, I'm BPWood124
 
-<!--
-**BPWood124/BPWood124** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · Tinkering with Linux
 
-Here are some ideas to get you started:
+> Yo, I'm a data scientist. Building things on the web. Building things with Python & PyTorch. Never far from cats.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### On my radar
+
+- web performance
+- CSS
+
+### Off-screen
+
+- Big on self-hosting
+- Happiest with a coffee and a blank page
+
+### Who am I
+
+- 📍 Based in Espoo
+- 🔭 Currently building a notes app
+
+### Languages
+
+- Hungarian & Greek speaker
+
+### Tech I use
+
+- Python & pandas, C++, Python, Dart, R, Go, Rust & WebAssembly
